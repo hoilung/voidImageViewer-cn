@@ -1615,6 +1615,7 @@
     <ClCompile Include="..\src\config.c" />
     <ClCompile Include="..\src\debug.c" />
     <ClCompile Include="..\src\ini.c" />
+    <ClCompile Include="..\src\localization.c" />
     <ClCompile Include="..\src\mem.c" />
     <ClCompile Include="..\src\os.c" />
     <ClCompile Include="..\src\safe_size.c" />
